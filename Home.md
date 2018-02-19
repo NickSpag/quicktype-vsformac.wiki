@@ -12,8 +12,8 @@ When registering, the id of the command must match a duplicate enum in the same 
 
 To provide a handler, create a subclass of CommandHandler, and override Run() and Update(). Update() is called to determine if the command is enabled. Set the `Enabled` property of the provided `CommandInfo` to true or false, depending on any custom logic. Ours checks if there is a document to paste to, and if there is anything on the clipboard. The run method of course contains the logic of the command itself.
 
-Adding files:
+### Adding files:
 Set the build action of any bundled resources (in our case a quicktype executable from npm building the core library) as an AddInFile.
 
-Use of the status bar:
+### Use of the status bar:
 Outlined [here](http://www.monodevelop.com/developers/articles/api-overview/#the-status-bar) for posterity.
